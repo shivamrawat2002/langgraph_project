@@ -1,0 +1,30 @@
+{
+  "name": "langgraph-rag-poc",
+  "version": "1.0.0",
+  "description": "LangGraph Hierarchical Agent with Weaviate RAG",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "dev": "nodemon --exec ts-node src/index.ts",
+    "build": "tsc",
+    "setup-weaviate": "ts-node src/setup-weaviate.ts",
+    "test-agent": "ts-node src/test-agent.ts"
+  },
+  "dependencies": {
+    "@langchain/community": "^1.1.15",
+    "@langchain/core": "^1.1.24",
+    "@langchain/google-genai": "^2.1.18",
+    "@langchain/langgraph": "^1.1.4",
+    "dotenv": "^16.4.5",
+    "graphql": "^16.12.0",
+    "uuid": "^9.0.1",
+    "weaviate-client": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/uuid": "^9.0.7",
+    "nodemon": "^3.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
